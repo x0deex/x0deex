@@ -43,7 +43,7 @@
 <h3>🌐 x0conf </h3>
 
 <!-- коротко о сайте: что это и для кого -->
-<p><sub>(В РАЗРАБОТКЕ )Школа программирования, которая превращает новичков в востребованных специалистов. Наши курсы построены на реальных задачах из индустрии, а не на сухой теории.</sub></p>
+<p><sub>Школа программирования, которая превращает новичков в востребованных специалистов. Наши курсы построены на реальных задачах из индустрии, а не на сухой теории.</sub></p>
 
 <p>
   <img src="https://img.shields.io/badge/python-000000?style=flat-square&logo=python&logoColor=e10600" />
@@ -52,7 +52,7 @@
   <img src="https://img.shields.io/badge/ci%2Fcd-000000?style=flat-square&logo=githubactions&logoColor=e10600" />
 </p>
 
-<a href="https://SITE_URL">
+<a href="https://x0conf.ru">
   <img src="https://img.shields.io/badge/OPEN%20SITE-%E2%86%92-000000?style=for-the-badge&labelColor=e10600" />
 </a>
 
